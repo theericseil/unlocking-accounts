@@ -10,12 +10,12 @@ In this tutorial, I create user accounts while unlocking them and resetting pass
     Active Directory Domain Services
     PowerShell
 
-<h2>Operating Systems Used</h2>h2>
+<h2>Operating Systems Used</h2>
 
     Windows Server 2022
     Windows 11 Pro (21H2)
 
-Dealing with Account Lockouts
+<h3>Dealing with Account Lockouts</h3>
 
 1. Get logged into dc-1
 
@@ -23,21 +23,28 @@ Dealing with Account Lockouts
 
 3. Attempt to log in with it 10 times with a bad password
 
-Configure Group Policy to Lockout the account after 5 attempts:
+* Configure Group Policy to Lockout the account after 5 attempts:
 
-Attempt to log in with it 6 times with a bad password
+* Attempt to log in with it 6 times with a bad password
 
 Observe that the account has been locked out within Active Directory
-Unlock the account
-Reset the password
-Attempt to login with it
 
-Enabling and Disabling Accounts
-Disable the same account in Active Directory
-Attempt to login with it, observe the error message
-Re-enable the account and attempt to login with it.
+1. Unlock the account
 
-Observing Logs
-Observe the logs in the Domain Controller
-Observe the logs on the client Machine
+2. Reset the password
 
+3. Attempt to login with it
+
+<h3>Enabling & Disabling Accounts</h3>
+
+1. Disable the same account in Active Directory
+
+2. Attempt to login with it, observe the error message
+
+3. Re-enable the account and attempt to login with it.
+
+<h3>Observing Logs</h3>
+
+1. Observe the logs in the Domain Controller
+
+2. Observe the logs on the client Machine
