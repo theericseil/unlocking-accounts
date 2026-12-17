@@ -29,11 +29,24 @@ In this tutorial, I create user accounts while unlocking them and resetting pass
 
 Observe that the account has been locked out within Active Directory
 
+
+<img src="users-5.png" alt="osTicket logo"/>
+
+<img src="users-4.png" alt="osTicket logo"/>
+
+<img src="users-1.png" alt="osTicket logo"/>
+
 1. Unlock the account
 
 2. Reset the password
 
 3. Attempt to login with it
+
+
+<img src="users-3.png" alt="osTicket logo"/>
+
+
+<img src="users-2.png" alt="osTicket logo"/>
 
 <h3>Enabling & Disabling Accounts</h3>
 
