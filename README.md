@@ -61,3 +61,5 @@ Observe that the account has been locked out within Active Directory
 1. Observe the logs in the Domain Controller
 
 2. Observe the logs on the client Machine
+
+End Of Lab
